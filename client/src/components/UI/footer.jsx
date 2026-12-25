@@ -1,8 +1,8 @@
 function Footer() {
   return (
-    <footer class="site-footer">
-      <a class="logo" href="#home">
-        <span>G</span> GEDEON<span class="logo-period">.</span>
+    <footer className="site-footer">
+      <a className="logo" href="/">
+        <span>G</span> GEDEON<span className="logo-period">.</span>
       </a>
       <p>DESIGNED WITH CARE · BUILT FOR EVERYONE</p>
       <a href="#home">BACK TO TOP ↑</a>

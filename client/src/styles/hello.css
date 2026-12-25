@@ -1,0 +1,247 @@
+.section-wrap {
+    max-width: 1240px;
+    margin: auto;
+    padding-left: 2.2%;
+    padding-right: 2.2%;
+}
+.welcome {
+    min-height: 650px;
+    padding-top: 72px;
+    padding-bottom: 75px;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    position: relative;
+    overflow: hidden
+}
+
+.eyebrow,
+.section-index,
+.location,
+.scroll-cue,
+.portrait-caption,
+.portrait-note,
+.art-kicker,
+.project-meta>span,
+.project-note,
+.ticker,
+.site-footer p,
+.site-footer>a:last-of-type,
+.site-footer small {
+    font: 9px var(--mono);
+    letter-spacing: .08em
+}
+
+.eyebrow {
+    color: var(--mint)
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    display: inline-block;
+    border-radius: 50%;
+    background: #8de0a5;
+    margin-right: 9px;
+    box-shadow: 0 0 0 4px #8de0a526;
+    animation: pulse 2.6s infinite
+}
+
+h1 {
+    font-size: clamp(38px, 4.4vw, 70px);
+    line-height: .93;
+    letter-spacing: -.09em;
+    margin: 28px 0 23px;
+    font-weight: 600
+}
+
+.name {
+    color: var(--mint);
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -.08em
+}
+
+.welcome-lead {
+    max-width: 390px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.85
+}
+
+.welcome-actions {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin-top: 30px
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 23px;
+    padding: 15px 19px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease
+}
+
+.button:hover {
+    transform: translateY(-4px)
+}
+
+.button-bright {
+    background: var(--mint);
+    color: #102019;
+    box-shadow: 0 0 0 0 #b9efcf35
+}
+
+.button-bright:hover {
+    box-shadow: 0 10px 35px #b9efcf35
+}
+
+.under-link {
+    font-size: 11px
+}
+
+.location {
+    margin-top: 67px;
+    color: #b9c4c6;
+    font-size: 8px
+}
+
+.location span {
+    color: var(--orange);
+    margin: 0 9px
+}
+
+.portrait-wrap {
+    height: 445px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    isolation: isolate
+}
+
+.portrait-glow {
+    position: absolute;
+    width: 265px;
+    height: 330px;
+    background: #ab7eff;
+    filter: blur(90px);
+    opacity: .43;
+    z-index: -2;
+    animation: glow 6s ease-in-out infinite alternate
+}
+
+.portrait-card {
+    position: relative;
+    width: min(290px, 74%);
+    height: 360px;
+    padding: 9px 9px 0;
+    background: #e2ddd3;
+    transform: rotate(4deg);
+    box-shadow: 0 23px 60px #060b10a6, 0 0 35px #b491ff75;
+    transition: transform .55s cubic-bezier(.2, .8, .2, 1), box-shadow .55s;
+    animation: card-float 6s ease-in-out infinite
+}
+
+.portrait-card:hover {
+    transform: rotate(0) translateY(-8px) scale(1.025);
+    box-shadow: 0 30px 75px #05090cbf, 0 0 52px #b491ffb0
+}
+
+.portrait-card img {
+    display: block;
+    width: 100%;
+    height: calc(100% - 42px);
+    object-fit: cover;
+    object-position: center 35%;
+    filter: saturate(.83)
+}
+
+.portrait-caption {
+    height: 42px;
+    color: #263037;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 8px;
+    padding: 0 7px
+}
+
+.caption-icon {
+    color: #9a4f3e;
+    font-size: 15px
+}
+
+.orbit {
+    position: absolute;
+    border: 1px solid #b9efcf53;
+    border-radius: 50%;
+    z-index: -1
+}
+
+.orbit-a {
+    width: 400px;
+    height: 400px;
+    animation: rotate 35s linear infinite
+}
+
+.orbit-b {
+    width: 330px;
+    height: 330px;
+    border-style: dashed;
+    border-color: #ff9a725c;
+    animation: rotate 42s linear infinite reverse
+}
+
+.hello-sticker {
+    position: absolute;
+    right: 0;
+    top: 17%;
+    display: grid;
+    place-content: center;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: #24150f;
+    text-align: center;
+    font: 9px/1.35 var(--mono);
+    transform: rotate(12deg);
+    animation: sticker-wiggle 5s ease-in-out infinite
+}
+
+.hello-sticker span {
+    font-size: 16px
+}
+
+.portrait-note {
+    position: absolute;
+    left: 3%;
+    bottom: 15%;
+    line-height: 1.7;
+    color: var(--muted);
+    font-size: 8px;
+    transform: rotate(-8deg)
+}
+
+.scroll-cue {
+    position: absolute;
+    bottom: 20px;
+    left: 7.2%;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--muted);
+    font-size: 8px
+}
+
+.scroll-cue span {
+    display: inline-block;
+    width: 27px;
+    height: 1px;
+    background: var(--orange)
+}
