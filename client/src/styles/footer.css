@@ -1,24 +1,24 @@
 .site-footer {
-    min-height: 82px;
-    padding: 18px max(11.2%, calc((100% - 1240px)/2));
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px
+  min-height: 82px;
+  padding: 18px max(11.2%, calc((100% - 1240px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
 }
 
 .site-footer p {
-    color: #abb7b9;
-    font-size: 7px
+  color: #abb7b9;
+  font-size: 7px;
 }
 
-.site-footer>a:last-of-type {
-    font-size: 8px;
-    color: #d3dbd9
+.site-footer > a:last-of-type {
+  font-size: 8px;
+  color: #d3dbd9;
 }
 
 .site-footer small {
-    display: none;
-    color: #abb7b9;
-    font-size: 7px
+  display: none;
+  color: #abb7b9;
+  font-size: 7px;
 }
