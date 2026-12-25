@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  --bg: #101b22;
+  --bg-soft: #15242c;
+  --panel: #1b2b34;
+  --ink: #f6f5f0;
+  --muted: #b9c4c6;
+  --line: #30414a;
+  --mint: #b9efcf;
+  --orange: #ff9a72;
+  --violet: #d4c4ff;
+  --mono: "DM Mono", monospace;
+  --sans: "Manrope", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
