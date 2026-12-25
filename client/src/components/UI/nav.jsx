@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 function Nav() {
   return (
     <header className="site-header">
@@ -5,13 +6,16 @@ function Nav() {
         <span>G</span> GEDEON<span className="logo-period">.</span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <Link href="about">About</Link>
+        <Link href="#skills">Skills</Link>
+        <Link href="projects">Projects</Link>
+        <Link href="#blogs">Blogs</Link>
+        <Link href="#contact">Contact</Link>
+        
       </nav>
-      <a className="header-cta" href="#contact">
+      <Link className="header-cta" href="#contact">
         Let’s talk <span aria-hidden="true">↗</span>
-      </a>
+      </Link>
     </header>
   );
 }

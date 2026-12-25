@@ -58,9 +58,6 @@ function HelloSection() {
           and a keyboard.
         </p>
       </div>
-      <a className="scroll-cue" href="#skills">
-        <span></span> SCROLL TO EXPLORE
-      </a>
     </>
   );
 }
