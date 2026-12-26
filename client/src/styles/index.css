@@ -33,74 +33,71 @@ body {
 }
 
 .ticker {
-    overflow: hidden;
-    padding: 17px 0;
-    background: var(--mint);
-    color: #14221b;
-    white-space: nowrap;
-    font-size: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 20px;
+  overflow: hidden;
+  padding: 17px 0;
+  background: var(--mint);
+  color: #14221b;
+  white-space: nowrap;
+  font-size: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
 }
 
 .ticker-track {
-    width: max-content;
-    animation: marquee 32s linear infinite
+  width: max-content;
+  animation: marquee 32s linear infinite;
 }
 
 .ticker b {
-    color: #ae5338;
-    margin: 0 29px
+  color: #ae5338;
+  margin: 0 29px;
 }
 
-
 @keyframes rotate {
-    to {
-        transform: rotate(360deg)
-    }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes pulse {
-    50% {
-        box-shadow: 0 0 0 7px #8de0a512
-    }
+  50% {
+    box-shadow: 0 0 0 7px #8de0a512;
+  }
 }
 
 @keyframes glow {
-    to {
-        opacity: .65;
-        transform: scale(1.14)
-    }
+  to {
+    opacity: 0.65;
+    transform: scale(1.14);
+  }
 }
 
 @keyframes card-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
 
-    0%,
-    100% {
-        translate: 0 0
-    }
-
-    50% {
-        translate: 0 -8px
-    }
+  50% {
+    translate: 0 -8px;
+  }
 }
 
 @keyframes sticker-wiggle {
+  0%,
+  100% {
+    rotate: 8deg;
+  }
 
-    0%,
-    100% {
-        rotate: 8deg
-    }
-
-    50% {
-        rotate: -4deg
-    }
+  50% {
+    rotate: -4deg;
+  }
 }
 
 @keyframes marquee {
-    to {
-        transform: translateX(-50%)
-    }
+  to {
+    transform: translateX(-50%);
+  }
 }

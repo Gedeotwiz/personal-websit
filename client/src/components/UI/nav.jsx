@@ -6,12 +6,11 @@ function Nav() {
         <span>G</span> GEDEON<span className="logo-period">.</span>
       </a>
       <nav aria-label="Main navigation">
-        <Link href="about">About</Link>
-        <Link href="#skills">Skills</Link>
-        <Link href="projects">Projects</Link>
-        <Link href="#blogs">Blogs</Link>
-        <Link href="#contact">Contact</Link>
-        
+        <Link href="/about">About</Link>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#blogs">Blogs</a>
+        <Link href="/contact">Contact</Link>
       </nav>
       <Link className="header-cta" href="#contact">
         Let’s talk <span aria-hidden="true">↗</span>

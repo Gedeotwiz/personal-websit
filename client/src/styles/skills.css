@@ -1,134 +1,161 @@
-
 .section-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 15px
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 15px;
 }
 
 .section-top .eyebrow {
-    margin: 0
+  margin: 0;
 }
 
 .section-index {
-    color: #96a6a8;
-    font-size: 8px
+  color: #96a6a8;
+  font-size: 8px;
 }
 
 .section-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    gap: 35px;
-    padding: 37px 0 35px
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 37px 0 35px;
 }
 
 .section-heading h2,
 .contact h2 {
-    margin: 0;
-    font-weight: 600;
-    font-size: clamp(38px, 5vw, 62px);
-    line-height: 1.08;
-    letter-spacing: -.075em
+  margin: 0;
+  font-weight: 600;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.08;
+  letter-spacing: -0.075em;
 }
 
 .section-heading h2 em,
 .contact h2 em {
-    font-family: Georgia, serif;
-    color: var(--mint);
-    font-weight: 400
+  font-family: Georgia, serif;
+  color: var(--mint);
+  font-weight: 400;
 }
 
-.section-heading>p {
-    max-width: 335px;
-    margin: 0 0 5px;
-    color: var(--muted);
-    font-size: 11px;
-    line-height: 1.85
+.section-heading > p {
+  max-width: 335px;
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.85;
 }
 
 .skill-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 14px;
 }
 
 .skill-card {
-    position: relative;
-    background: var(--bg-soft);
-    padding: 24px 23px 22px;
-    min-height: 270px;
-    border: 1px solid #263840;
-    transition: transform .3s ease, border-color .3s, background-color .3s
+  position: relative;
+  background: var(--bg-soft);
+  padding: 24px 23px 22px;
+  min-height: 270px;
+  border: 1px solid #263840;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s,
+    background-color 0.3s;
 }
 
 .skill-card:hover {
-    transform: translateY(-7px);
-    border-color: #8dd8b080;
-    background: #192a30
+  transform: translateY(-7px);
+  border-color: #8dd8b080;
+  background: #192a30;
 }
 
 .skill-no {
-    position: absolute;
-    right: 21px;
-    top: 23px;
-    color: #9ba9ab;
-    font: 9px var(--mono)
+  position: absolute;
+  right: 21px;
+  top: 23px;
+  color: #9ba9ab;
+  font: 9px var(--mono);
 }
 
 .skill-icon {
-    width: 40px;
-    height: 40px;
-    display: grid;
-    place-items: center;
-    margin-bottom: 22px;
-    color: var(--bg);
-    background: var(--mint);
-    font: 13px var(--mono)
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 22px;
+  color: var(--bg);
+  background: var(--mint);
+  font: 13px var(--mono);
 }
 
 .icon-motion {
-    border-radius: 50%;
-    background: var(--violet);
-    font-size: 20px
+  border-radius: 50%;
+  background: var(--violet);
+  font-size: 20px;
 }
 
 .icon-design {
-    background: var(--orange);
-    font-size: 19px
+  background: var(--orange);
+  font-size: 19px;
 }
 
 .skill-card h3 {
-    font-size: 15px;
-    margin: 0 0 10px;
-    letter-spacing: -.03em
+  font-size: 15px;
+  margin: 0 0 10px;
+  letter-spacing: -0.03em;
 }
 
 .skill-card p {
-    min-height: 43px;
-    color: var(--muted);
-    font-size: 10px;
-    line-height: 1.75;
-    margin: 0 0 14px
+  min-height: 43px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.75;
+  margin: 0 0 14px;
 }
 
 .skill-card ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    border-top: 1px solid var(--line)
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
 }
 
 .skill-card li {
-    font: 8px var(--mono);
-    color: #c3cece;
-    padding-top: 10px;
-    margin-top: 9px
+  font: 8px var(--mono);
+  color: #c3cece;
+  padding-top: 10px;
+  margin-top: 9px;
+  line-height: 1.6;
 }
 
 .skill-card li::before {
-    content: '↗';
-    color: var(--orange);
-    margin-right: 8px
+  content: "↗";
+  color: var(--orange);
+  margin-right: 8px;
+}
+
+@media (max-width: 640px) {
+  .skill-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .skill-card {
+    padding: 22px 20px;
+  }
+
+  .skill-card h3 {
+    font-size: 16px;
+  }
+
+  .skill-card p {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  .skill-card li {
+    font-size: 9px;
+    margin-right: 9px;
+  }
 }
