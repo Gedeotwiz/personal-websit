@@ -6,8 +6,6 @@
 }
 .welcome {
   min-height: 650px;
-  padding-top: 72px;
-  padding-bottom: 75px;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   align-items: center;
@@ -130,7 +128,7 @@ h1 {
 .portrait-glow {
   position: absolute;
   width: 265px;
-  height: 330px;
+  height: 300px;
   background: #ab7eff;
   filter: blur(90px);
   opacity: 0.43;

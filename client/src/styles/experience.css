@@ -1,0 +1,269 @@
+.experience {
+  padding-top: 50px;
+  padding-bottom: 105px;
+}
+
+.experience-layout {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+.experience-list {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  padding-left: 27px;
+}
+
+.experience-list::before {
+  position: absolute;
+  top: 9px;
+  bottom: 16px;
+  left: 5px;
+  width: 1px;
+  background: linear-gradient(var(--mint), var(--violet) 55%, var(--orange));
+  content: "";
+}
+
+.experience-item {
+  position: relative;
+  padding: 0 0 30px;
+}
+
+.experience-item:last-child {
+  padding-bottom: 0;
+}
+
+.experience-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin: 22px 0 0;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font: 9px var(--mono);
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.experience-toggle:hover {
+  border-color: var(--mint);
+  color: var(--mint);
+}
+
+.experience-toggle span {
+  color: var(--orange);
+}
+
+.experience-marker {
+  position: absolute;
+  top: 4px;
+  left: -27px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--bg);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px currentColor;
+}
+
+.marker-mint {
+  color: var(--mint);
+  background: var(--mint);
+}
+.marker-orange {
+  color: var(--orange);
+  background: var(--orange);
+}
+.marker-violet {
+  color: var(--violet);
+  background: var(--violet);
+}
+
+.experience-item-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.experience-item h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.experience-company {
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.experience-company strong {
+  color: var(--mint);
+  font-weight: 600;
+}
+
+.experience-period {
+  flex: 0 0 auto;
+  color: #9ba9ab;
+  font: 9px var(--mono);
+  white-space: nowrap;
+}
+
+.experience-item ul {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-item li {
+  position: relative;
+  margin-top: 6px;
+  padding-left: 14px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.experience-item li::before {
+  position: absolute;
+  left: 0;
+  color: var(--orange);
+  content: "↗";
+}
+
+.github-card {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 21px;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+}
+
+.github-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.github-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--violet);
+  color: var(--bg);
+  font: 700 10px var(--mono);
+}
+
+.github-card h3 {
+  margin: 14px 0 6px;
+  font-size: 16px;
+  letter-spacing: -0.04em;
+}
+
+.github-card > p {
+  margin: 0 0 17px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.github-calendar-wrap {
+  overflow-x: auto;
+  padding: 13px 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.github-calendar-wrap > div {
+  width: max-content;
+  min-width: 100%;
+}
+
+.github-calendar-wrap svg {
+  display: block;
+}
+
+.github-legend {
+  display: flex;
+  justify-content: flex-end;
+  gap: 3px;
+  padding: 8px 11px 0;
+}
+
+.github-legend-swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: #161b22;
+}
+
+.github-legend-swatch:nth-child(2) {
+  background: #0e4429;
+}
+.github-legend-swatch:nth-child(3) {
+  background: #006d32;
+}
+.github-legend-swatch:nth-child(4) {
+  background: #26a641;
+}
+.github-legend-swatch:nth-child(5) {
+  background: #39d353;
+}
+
+.github-profile-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--mint);
+  font-size: 10px;
+}
+
+.github-profile-link span {
+  margin-left: 7px;
+  color: var(--orange);
+}
+
+@media (max-width: 900px) {
+  .experience-layout {
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .experience-list,
+  .github-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .experience {
+    padding-top: 40px;
+    padding-bottom: 80px;
+  }
+
+  .experience-list {
+    padding-left: 23px;
+  }
+
+  .experience-marker {
+    left: -23px;
+  }
+
+  .experience-item-heading {
+    display: block;
+  }
+
+  .experience-period {
+    display: inline-block;
+    margin-top: 8px;
+  }
+}

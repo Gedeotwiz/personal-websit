@@ -18,7 +18,7 @@ function HelloSection() {
           life in every interaction.
         </p>
         <div className="welcome-actions">
-          <a className="button button-bright" href="#projects">
+          <a className="button button-bright" href="/about/#projects">
             See my work <span aria-hidden="true">↓</span>
           </a>
           <a className="under-link" href="#contact">
@@ -58,9 +58,6 @@ function HelloSection() {
           and a keyboard.
         </p>
       </div>
-      <a className="scroll-cue" href="#skills">
-        <span></span> SCROLL TO EXPLORE
-      </a>
     </>
   );
 }
