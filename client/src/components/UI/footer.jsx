@@ -1,13 +1,20 @@
+import { GLink, GText } from "@/components/share";
 function Footer() {
   return (
     <footer className="site-footer">
-      <a className="logo" href="/">
-        <span>G</span> GEDEON<span className="logo-period">.</span>
-      </a>
-      <p>DESIGNED WITH CARE · BUILT FOR EVERYONE</p>
-      <a href="#home">BACK TO TOP ↑</a>
+      <GLink className="logo" href="/">
+        <GText as="span">G</GText> GEDEON
+        <GText as="span" className="logo-period">
+          .
+        </GText>
+      </GLink>
+      <GText>DESIGNED WITH CARE · BUILT FOR EVERYONE</GText>
+      <GLink href="#home">BACK TO TOP ↑</GLink>
       <small>
-        © <span id="year">2026</span>
+        ©{" "}
+        <GText as="span" id="year">
+          2026
+        </GText>
         GEDEON
       </small>
     </footer>

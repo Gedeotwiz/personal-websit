@@ -1,15 +1,16 @@
+import { GSection } from "@/components/share";
 import HelloSection from "./hello";
 
 function Index() {
   return (
     <main>
-      <section
+      <GSection
         className="welcome section-wrap"
         id="home"
         aria-labelledby="welcome-title"
       >
         <HelloSection />
-      </section>
+      </GSection>
     </main>
   );
 }
