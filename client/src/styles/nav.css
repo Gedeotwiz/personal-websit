@@ -26,6 +26,29 @@ a:focus-visible {
 .skip-link:focus {
   top: 12px;
 }
+
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: #101b22ed;
+  backdrop-filter: blur(8px);
+}
+
+.page-transition img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  animation: logo-spin 5s linear infinite;
+}
+
+@keyframes logo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
 .site-header {
   height: 78px;
   padding: 0 max(11.2%, calc((100% - 1240px) / 2));

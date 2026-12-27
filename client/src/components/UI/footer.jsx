@@ -1,9 +1,11 @@
+import { GLink } from "@/components/share";
+
 function Footer() {
   return (
     <footer className="site-footer">
-      <a className="logo" href="/">
+      <GLink className="logo" to="/">
         <span>G</span> GEDEON<span className="logo-period">.</span>
-      </a>
+      </GLink>
       <p>DESIGNED WITH CARE · BUILT FOR EVERYONE</p>
       <a href="#home">BACK TO TOP ↑</a>
       <small>
