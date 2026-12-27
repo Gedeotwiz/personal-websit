@@ -1,17 +1,34 @@
+import { useLocation } from "react-router-dom";
+import { GLink, GText } from "@/components/share";
+
 function Nav() {
+  const { pathname, hash } = useLocation();
+  const isActive = (path, sectionHash) =>
+    sectionHash
+      ? pathname === "/" && hash === sectionHash
+      : pathname === path;
+
   return (
     <header className="site-header">
-      <a className="logo" href="#home" aria-label="Gedeon home">
-        <span>G</span> GEDEON<span className="logo-period">.</span>
-      </a>
+      <GLink className="logo" href="/" aria-label="Gedeon home">
+        <GText as="span">G</GText> GEDEON
+        <GText as="span" className="logo-period">
+          .
+        </GText>
+      </GLink>
       <nav aria-label="Main navigation">
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <GLink to="/about" aria-current={isActive("/about") ? "page" : undefined}>About</GLink>
+        <GLink to="/#skills" aria-current={isActive("/", "#skills") ? "location" : undefined}>Skills</GLink>
+        <GLink to="/#experience" aria-current={isActive("/", "#experience") ? "location" : undefined}>Experience</GLink>
+        <GLink to="/#blogs" aria-current={isActive("/", "#blogs") ? "location" : undefined}>Blogs</GLink>
+        <GLink to="/contact" aria-current={isActive("/contact") ? "page" : undefined}>Contact</GLink>
       </nav>
-      <a className="header-cta" href="#contact">
-        Let’s talk <span aria-hidden="true">↗</span>
-      </a>
+      <GLink className="header-cta" to="/contact">
+        Let’s talk{" "}
+        <GText as="span" aria-hidden="true">
+          ↗
+        </GText>
+      </GLink>
     </header>
   );
 }

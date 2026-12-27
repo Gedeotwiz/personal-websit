@@ -85,6 +85,16 @@ a:focus-visible {
   color: var(--mint);
 }
 
+.site-header nav a[aria-current="page"],
+.site-header nav a[aria-current="location"] {
+  color: var(--orange);
+}
+
+.site-header nav a[aria-current="page"]:hover,
+.site-header nav a[aria-current="location"]:hover {
+  color: var(--orange);
+}
+
 .header-cta {
   font-size: 11px;
   border-bottom: 1px solid #b9efcf80;

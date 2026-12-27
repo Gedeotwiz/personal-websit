@@ -1,0 +1,9 @@
+export { default as GButton } from "./GButton";
+export { default as GContainer } from "./GContainer";
+export { default as GHeader } from "./GHeader";
+export { default as GImage } from "./GImage";
+export { default as GInput } from "./GInput";
+export { default as GLink } from "./GLink";
+export { default as GSection } from "./GSection";
+export { default as GText } from "./GText";
+export { default as GTextarea } from "./GTextarea";

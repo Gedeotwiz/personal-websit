@@ -18,10 +18,10 @@ function HelloSection() {
           life in every interaction.
         </p>
         <div className="welcome-actions">
-          <a className="button button-bright" href="#projects">
+          <a className="button button-bright" href="about/#projects">
             See my work <span aria-hidden="true">↓</span>
           </a>
-          <a className="under-link" href="#contact">
+          <a className="under-link" href="/contact">
             Get in touch <span aria-hidden="true">↗</span>
           </a>
         </div>
