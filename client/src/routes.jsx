@@ -6,6 +6,7 @@ import {
 import Layout from "@components/UI/layout.jsx";
 
 import Home from "@pages/home.jsx";
+import ContactMe from "./pages/contact";
 
 function Routes() {
   return (
@@ -13,6 +14,7 @@ function Routes() {
       <Switch>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
+          <Route path="/contact" element={<ContactMe />} />
         </Route>
       </Switch>
     </Router>
