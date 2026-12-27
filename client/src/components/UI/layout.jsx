@@ -1,16 +1,17 @@
+import { GContainer } from "@/components/share";
 import { Outlet } from "react-router-dom";
 import Nav from "./nav";
 import Footer from "./footer";
 
 function Layout() {
   return (
-    <div className="layout">
+    <GContainer className="layout">
       <Nav />
       <main>
         <Outlet />
       </main>
       <Footer />
-    </div>
+    </GContainer>
   );
 }
 
