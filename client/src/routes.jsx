@@ -6,6 +6,7 @@ import {
 import Layout from "@components/UI/layout.jsx";
 
 import Home from "@pages/home.jsx";
+import Auth from "./pages/auth";
 
 function Routes() {
   return (
@@ -14,6 +15,8 @@ function Routes() {
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
         </Route>
+        <Route path="login" element={<Auth />} />
+        <Route path="signup" element={<Auth />} />
       </Switch>
     </Router>
   );
