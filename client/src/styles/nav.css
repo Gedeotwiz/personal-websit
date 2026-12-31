@@ -40,6 +40,15 @@ a:focus-visible {
   backdrop-filter: blur(14px);
 }
 
+.menu-toggle,
+.mobile-current-page {
+  display: none;
+}
+
+.mobile-menu-panel {
+  display: contents;
+}
+
 .logo {
   display: flex;
   align-items: center;
